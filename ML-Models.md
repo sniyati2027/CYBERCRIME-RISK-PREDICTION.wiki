@@ -59,3 +59,5 @@ The dataset was synthetically generated with partially random city assignments. 
 ---
 
 ## High Risk Rule
+is_high_risk = 1 if (fraud_amount > 50,000 AND time_to_withdrawal < 120 mins) = 0 otherwise
+This 2-hour window is the **critical intervention period** for law enforcement to freeze funds.
