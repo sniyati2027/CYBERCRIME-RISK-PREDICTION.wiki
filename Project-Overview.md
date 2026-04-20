@@ -1,5 +1,3 @@
-# Project Overview
-
 ## Problem Statement
 
 The National Cybercrime Reporting Portal (NCRP) receives approximately **8,000 complaints daily**. The number is rising. Currently the system is reactive — complaints come in, LEAs act after the fact. By then the money is already withdrawn and gone.
