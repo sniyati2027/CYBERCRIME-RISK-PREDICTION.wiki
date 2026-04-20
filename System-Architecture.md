@@ -1,5 +1,3 @@
-System Architecture
-
 ## Tech Stack
 
 | Layer | Technology | Purpose |
