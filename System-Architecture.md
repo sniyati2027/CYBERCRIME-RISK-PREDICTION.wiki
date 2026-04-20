@@ -20,22 +20,36 @@ System Architecture
 
 ## Data Flow
 
-Citizen files complaint
-        ↓
-POST /predict (FastAPI)
-        ↓
-Feature Engineering (scaling, encoding, transformation)
-        ↓
-Model 1: Logistic Regression → Risk Score (0–1) + HIGH/LOW
-Model 2: Random Forest → Predicted Withdrawal City
-        ↓
-If HIGH or CRITICAL → Trigger n8n Webhook
-        ↓
-n8n → Twilio → WhatsApp Alert to Authorities
-        ↓
-Response returned to frontend with full prediction
-        ↓
-GIS Map Updated | LEA Dashboard Updated
+1. Citizen submits complaint
+   └── POST /predict (FastAPI)
+
+2. Backend Processing
+   └── Feature Engineering
+       • Scaling
+       • Encoding
+       • Transformation
+
+3. Machine Learning Models
+   ├── Logistic Regression
+   │     → Risk Score (0–1)
+   │     → Classification (HIGH / LOW)
+   │
+   └── Random Forest
+         → Predicted Withdrawal City
+
+4. Alert Trigger System
+   └── If risk = HIGH or CRITICAL
+         → Send request to n8n Webhook
+
+5. Notification Pipeline
+   └── n8n → Twilio → WhatsApp Alert to Authorities
+
+6. Response Handling
+   └── Prediction returned to frontend
+
+7. UI Updates
+   ├── GIS Map updated
+   └── LEA Dashboard updated
 
 ---
 
