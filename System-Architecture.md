@@ -20,7 +20,6 @@ System Architecture
 
 ## Data Flow
 
-\`\`\`
 Citizen files complaint
         ↓
 POST /predict (FastAPI)
@@ -37,13 +36,11 @@ n8n → Twilio → WhatsApp Alert to Authorities
 Response returned to frontend with full prediction
         ↓
 GIS Map Updated | LEA Dashboard Updated
-\`\`\`
 
 ---
 
 ## Project Structure
 
-\`\`\`bash
 CYBERCRIME-RISK-PREDICTION/
 │
 ├── backend/
@@ -64,7 +61,6 @@ CYBERCRIME-RISK-PREDICTION/
 │
 ├── Dockerfile
 └── docker-compose.yml
-\`\`\`
 
 ---
 
