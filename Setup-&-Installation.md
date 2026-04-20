@@ -1,5 +1,3 @@
-# Setup & Installation
-
 ## Prerequisites
 - Python 3.11+
 - Docker Desktop
