@@ -1,5 +1,3 @@
-# ML Models
-
 ## Model 1 — Logistic Regression (High Risk Prediction)
 
 **Task:** Binary classification — Is this complaint HIGH RISK or not?
