@@ -1,5 +1,3 @@
-# Deployment
-
 ## Docker Deployment
 
 The project is fully containerized. The Dockerfile:
