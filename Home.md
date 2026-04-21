@@ -25,7 +25,7 @@ Built in response to the I4C problem statement:
 | [[System Architecture]] | Tech stack, components, data flow |
 | [[Dataset]] | How data was generated, features, statistics |
 | [[ML Models]] | Models used, accuracy, feature importance |
-| [[API Endpoints]] | All FastAPI endpoints |
+| [[API Reference]] | All FastAPI endpoints |
 | [[Setup & Installation]] | How to run locally and with Docker |
 | [[Deployment]] | How to deploy on Render |
 
