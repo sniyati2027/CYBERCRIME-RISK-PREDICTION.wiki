@@ -40,27 +40,24 @@ GIS Map updated | LEA Dashboard updated
 
 ## Project Structure
 
+```
 CYBERCRIME-RISK-PREDICTION/
-│
 ├── backend/
-│   ├── main.py              # FastAPI app & endpoints
-│   ├── models/              # Trained ML models (.pkl)
+│   ├── main.py              # FastAPI app + all endpoints
+│   ├── models/              # Trained ML model files (.pkl)
 │   └── requirements.txt
-│
 ├── frontend/
 │   ├── index.html           # GIS Map Dashboard
 │   ├── predict.html         # Complaint Input Form
-│   ├── lea.html             # LEA Intelligence Dashboard
+│   ├── lea.html             # LEA Intelligence Interface
 │   └── reports.html         # EDA & Analytics Reports
-│
-├── eda_plots/               # Generated charts
+├── eda_plots/               # Generated chart images
 ├── cybercrime_dataset.csv   # Synthetic dataset
-├── city_risk_stats.csv      # City-level risk insights
-├── generated_alerts.json    # Alert logs
-│
+├── city_risk_stats.csv      # City risk intelligence
+├── generated_alerts.json    # Alert log
 ├── Dockerfile
 └── docker-compose.yml
-
+```
 
 ## API Endpoints
 
